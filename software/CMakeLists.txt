@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.13)
 
 set(CMAKE_C_STANDARD 11)
@@ -11,69 +10,59 @@ set(PICO_EXTRAS_PATH "../lib/pico-extras")
 include(cmake/pico_sdk_import.cmake)
 include(cmake/pico_extras_import.cmake)
 
-# set(FAMILY rp2040)
-# include(${CMAKE_CURRENT_SOURCE_DIR}/lib/pico-sdk/lib/tinyusb/hw/bsp/family_support.cmake)
+project(main C CXX ASM)
 
 # Initialise the Raspberry Pi Pico SDK
 pico_sdk_init()
 
-project(main C CXX ASM)
+set(FIRMWARE_INCLUDES include common core drivers boot)
 
-# Add executable. Default name is the project name, version 0.1
+# Settings shared by application and bootloader
+function(desk_target name linker_dir)
+    pico_set_program_name(${name} ${name})
+    pico_set_program_version(${name} "1.0")
+    target_include_directories(${name} PRIVATE ${FIRMWARE_INCLUDES})
+    target_compile_definitions(${name} PRIVATE PICO_FLASH_SIZE_BYTES=16777216
+        PICO_STACK_SIZE=0x1000) # protocol frames live on the stack
+    target_compile_options(${name} PRIVATE -Wall -Wextra)
+    # no stdio: the only UART is the RS485 bus
+    pico_enable_stdio_uart(${name} 0)
+    pico_enable_stdio_usb(${name} 0)
+    pico_add_linker_script_override_path(${name} ${CMAKE_CURRENT_SOURCE_DIR}/boot/${linker_dir})
+    target_link_libraries(${name}
+        pico_stdlib
+        pico_unique_id
+        hardware_dma
+        hardware_flash
+        hardware_irq
+        hardware_uart
+        hardware_watchdog
+    )
+    pico_add_extra_outputs(${name})
+endfunction()
 
-include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include ${CMAKE_CURRENT_BINARY_DIR} ".")
-
-# add_subdirectory(lib/audio)
-# add_subdirectory(lib/oled_ssd1306)
-# file(GLOB filescpp "src/*.cpp")
-file(GLOB filesc "src/*.c")
-
-add_executable(main
-    # ${filescpp}
-    ${filesc}
+add_executable(app
+    src/main.c
+    common/proto.c
+    core/control.c
+    core/node.c
+    core/params.c
+    core/poslog.c
+    drivers/adc.c
+    drivers/flash.c
+    drivers/motor.c
+    drivers/rs485.c
+    drivers/sensors.c
 )
+desk_target(app ld_app)
+target_link_libraries(app hardware_adc hardware_i2c hardware_pwm)
 
-pico_set_program_name(main "main")
-pico_set_program_version(main "0.1")
-
-pico_enable_stdio_uart(main 1)
-pico_enable_stdio_usb(main 0)
-
-# Add the standard library to the build
-target_link_libraries(main pico_stdlib)
-
-# Add any user requested libraries
-target_link_libraries(main
-        # hardware_adc
-        # hardware_spi
-        # hardware_i2c
-        # hardware_dma
-        # hardware_pio
-        # hardware_irq
-        # hardware_interp
-        # hardware_timer
-        # hardware_watchdog
-        # hardware_clocks
-        # pico_bootsel_via_double_reset
-        # pico_util_buffer
-        # pico_multicore
-        pico_stdio_uart
-        )
-
-# target_compile_definitions(main PRIVATE
-#         USE_AUDIO_I2S=1
-#         #PICO_DEFAULT_UART_BAUD_RATE=921600
-#         )
-
-file(GLOB files "${CMAKE_CURRENT_LIST_DIR}/piosrc/*.pio")
-foreach(file ${files})
-    message ("Adding ${file}")
-    pico_generate_pio_header(main ${file})
-endforeach()
-
-# Enable this if overclocking > 200MHz is required
-#pico_define_boot_stage2(slower_boot2 ${PICO_DEFAULT_BOOT_STAGE2_FILE})
-#target_compile_definitions(slower_boot2 PRIVATE PICO_FLASH_SPI_CLKDIV=4)
-#pico_set_boot_stage2(main slower_boot2)
-
-pico_add_extra_outputs(main)
+add_executable(bootloader
+    boot/boot_main.c
+    boot/update.c
+    common/proto.c
+    core/params.c
+    drivers/flash.c
+    drivers/rs485.c
+)
+desk_target(bootloader ld_boot)
