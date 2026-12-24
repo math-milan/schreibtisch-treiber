@@ -5,7 +5,7 @@
 	(uuid "d3cb5883-5d43-4c2a-b8ed-1d96c6479477")
 	(paper "A5")
 	(lib_symbols
-		(symbol "Connectors_Generic:Conn_01x04"
+		(symbol "Connectors_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,27 +90,16 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x01_1_1"
 				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -124,30 +113,8 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -164,53 +131,122 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mechanical:MountingHole_3.2mm_M3_ISO14580_Pad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -339,23 +375,13 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 40.64) (xy 29.21 24.13)
+			(xy 24.13 120.65) (xy 24.13 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0668a269-bb87-46ae-9132-de9d145879f7")
-	)
-	(wire
-		(pts
-			(xy 24.13 48.26) (xy 38.1 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cb7085c-0a44-467a-abb6-d5222c896a56")
+		(uuid "2cb567ba-1a12-4449-8332-8a682f37c288")
 	)
 	(wire
 		(pts
@@ -386,16 +412,6 @@
 			(type default)
 		)
 		(uuid "57476158-f19d-404c-8642-6550dfb8a8d4")
-	)
-	(wire
-		(pts
-			(xy 24.13 40.64) (xy 29.21 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65057cd6-76e1-4389-8f9e-e3699eba5d5c")
 	)
 	(wire
 		(pts
@@ -439,23 +455,43 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 45.72) (xy 38.1 45.72)
+			(xy 26.67 45.72) (xy 38.1 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bd39982a-7c79-42aa-9ad6-b4f1b9002d1d")
+		(uuid "ae5656ee-16e5-434e-9aaf-50cd2082bfee")
 	)
 	(wire
 		(pts
-			(xy 29.21 24.13) (xy 38.1 24.13)
+			(xy 26.67 34.29) (xy 29.21 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7215336-da57-4d95-9fdf-9059b76342ef")
+		(uuid "bee28278-d664-428e-9b10-f33dfcd30485")
+	)
+	(wire
+		(pts
+			(xy 49.53 120.65) (xy 49.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf715f0a-c667-46fd-8d3b-a2bd2b0baa5d")
+	)
+	(wire
+		(pts
+			(xy 26.67 24.13) (xy 38.1 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0e66493-117c-48fa-b50a-784d85f33515")
 	)
 	(wire
 		(pts
@@ -466,16 +502,6 @@
 			(type default)
 		)
 		(uuid "d802575e-85a7-4f3f-8d26-51735b2d811c")
-	)
-	(wire
-		(pts
-			(xy 24.13 43.18) (xy 27.94 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db2ebf16-c441-4da6-a099-67d7a0148c49")
 	)
 	(wire
 		(pts
@@ -507,10 +533,19 @@
 		)
 		(uuid "f5e24c52-6383-44e8-872a-f255dd0d284a")
 	)
+	(wire
+		(pts
+			(xy 26.67 58.42) (xy 38.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7618c92-dde4-4a1a-b8e1-bad1f662f5b8")
+	)
 	(symbol
-		(lib_id "Connectors_Generic:Conn_01x04")
-		(at 19.05 43.18 0)
-		(mirror y)
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 21.59 58.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -519,9 +554,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b0992728-cdc9-4428-8ab3-42d5c7f1a7b1")
-		(property "Reference" "J3"
-			(at 19.05 34.29 0)
+		(uuid "12f0a084-0d35-4da9-8bcd-be36cc56e995")
+		(property "Reference" "J5"
+			(at 21.59 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -530,8 +565,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 19.05 36.83 0)
+		(property "Value" "D-"
+			(at 21.59 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -540,8 +575,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connectors:CONN-04x01_1.5mm"
-			(at 19.05 43.18 0)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 21.59 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -552,7 +587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 43.18 0)
+			(at 21.59 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -562,8 +597,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 19.05 43.18 0)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 21.59 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -574,21 +609,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf3ab4b2-413c-4f89-8ede-98c0bb53a1e2")
-		)
-		(pin "2"
-			(uuid "0b333614-84c0-42c0-bf8a-89991f575a6f")
-		)
-		(pin "4"
-			(uuid "e8eb2b6d-a16f-4fa2-8645-e7f4be9c9a07")
-		)
-		(pin "3"
-			(uuid "52492069-b06e-4ab3-b94c-e6c7b47eb236")
+			(uuid "33b1b98b-3c06-4485-80ed-39eeec59dcdb")
 		)
 		(instances
 			(project "hardware"
 				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
-					(reference "J3")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -596,7 +622,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 27.94 43.18 90)
+		(at 49.53 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -604,10 +630,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf5ab21e-79a9-4b9f-97e8-ad166c8c7787")
-		(property "Reference" "#PWR059"
-			(at 34.29 43.18 0)
+		(uuid "1bcdbf87-e004-4cb4-8c42-0c88f818b998")
+		(property "Reference" "#PWR050"
+			(at 49.53 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -618,7 +643,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 43.1799 90)
+			(at 51.562 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -629,7 +654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 43.18 0)
+			(at 49.53 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -640,7 +665,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 43.18 0)
+			(at 49.53 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -651,7 +676,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 43.18 0)
+			(at 49.53 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -662,12 +687,558 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1fdce72-c5c6-491a-af74-bbb8b8fe7af1")
+			(uuid "7eaabd0a-28d5-4174-b974-df4a37d66b47")
 		)
 		(instances
 			(project "hardware"
 				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
-					(reference "#PWR059")
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 24.13 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20963136-9ce9-495c-816b-05a132f8a240")
+		(property "Reference" "H1"
+			(at 26.67 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 26.67 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mechanical:MountingHole_3.2mm_M3_ISO14580_Pad"
+			(at 24.13 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 24.13 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7bfb3dd4-66e0-4461-bd1a-64e761702e23")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 49.53 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55b248e0-6eae-4a0e-8ba2-1f0a6e1b12c4")
+		(property "Reference" "H2"
+			(at 52.07 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 52.07 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mechanical:MountingHole_3.2mm_M3_ISO14580_Pad"
+			(at 49.53 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 49.53 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32e1538a-2ab7-4f0d-99b9-411ab2387713")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 21.59 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b178e97-ba0c-489c-90d8-e5c95a6283e2")
+		(property "Reference" "J4"
+			(at 21.59 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D+"
+			(at 21.59 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 21.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 21.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08be92cc-29b0-4912-8bde-41bc0888d237")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 21.59 24.13 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ff61761-99ce-4bfb-bbb1-2db4e8601120")
+		(property "Reference" "J2"
+			(at 21.59 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "24V"
+			(at 21.59 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 21.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 21.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "589ba58a-1c45-43bc-937a-76ac6e7283c3")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d06573b-1e6c-4dd9-b5a8-2ede9cc8a080")
+		(property "Reference" "#PWR049"
+			(at 24.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.162 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "662ac734-fc8e-496a-b557-facd8717ea35")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 34.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91529be8-145d-4f2d-bbff-830d6f6782de")
+		(property "Reference" "#PWR048"
+			(at 35.56 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 34.2899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0397e2ce-22d8-4e79-af0c-4583772cbb70")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 21.59 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6b85fd8-6997-45ae-b906-88a896713ab4")
+		(property "Reference" "J3"
+			(at 21.59 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G"
+			(at 21.59 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b91e1cf4-9ee1-46bf-a651-28f792fc66cf")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -700,7 +1271,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "subsheets\\comunitation.kicad_sch"
+		(property "Sheetfile" "subsheets/comunitation.kicad_sch"
 			(at 38.1 64.7196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -742,7 +1313,7 @@
 			)
 		)
 		(pin "DATA_{Z}" input
-			(at 38.1 48.26 180)
+			(at 38.1 58.42 180)
 			(uuid "3373b6ef-4559-44d6-8691-f70737b423f8")
 			(effects
 				(font
@@ -962,7 +1533,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "subsheets\\power_elektronik.kicad_sch"
+		(property "Sheetfile" "subsheets/power_elektronik.kicad_sch"
 			(at 38.1 31.6996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1028,7 +1599,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "subsheets\\motordriver.kicad_sch"
+		(property "Sheetfile" "subsheets/motordriver.kicad_sch"
 			(at 151.13 64.7196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1114,7 +1685,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "subsheets\\sensors.kicad_sch"
+		(property "Sheetfile" "subsheets/sensors.kicad_sch"
 			(at 38.1 93.2946 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1,6 +1,6 @@
 [submodule "software/lib/pico-sdk"]
-	path = lib/pico-sdk
+	path = software/lib/pico-sdk
 	url = https://github.com/raspberrypi/pico-sdk.git
 [submodule "software/lib/pico-extras"]
-	path = lib/pico-extras
+	path = software/lib/pico-extras
 	url = https://github.com/raspberrypi/pico-extras.git

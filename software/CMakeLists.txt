@@ -23,8 +23,6 @@ project(main C CXX ASM)
 
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include ${CMAKE_CURRENT_BINARY_DIR} ".")
 
-add_subdirectory(lib/librp2040)
-
 # add_subdirectory(lib/audio)
 # add_subdirectory(lib/oled_ssd1306)
 # file(GLOB filescpp "src/*.cpp")
@@ -60,8 +58,6 @@ target_link_libraries(main
         # pico_util_buffer
         # pico_multicore
         pico_stdio_uart
-        tinyusb_device
-        ws2812b
         )
 
 # target_compile_definitions(main PRIVATE

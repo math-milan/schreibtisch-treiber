@@ -1,0 +1,94 @@
+(version 1)
+# JLCPCB, 4 Layer, 35 um (1 oz) Kupfer, Standard-FR4
+# Quelle: https://jlcpcb.com/capabilities/pcb-capabilities (Stand 2026-12-23)
+# Bei gleichem Constraint gewinnt die weiter unten stehende Regel.
+#
+# Leiterbahnabstand (0.09 mm) und Pad-Abstaende stehen absichtlich NICHT hier:
+# eigene clearance-Regeln ueberschreiben die Netzklassen.
+# Bitte unter Platineneinstellungen > Constraints eintragen.
+
+# --- Leiterbahnen ---
+(rule "Leiterbahnbreite"
+  (constraint track_width (min 0.09mm)))
+
+# --- Vias (kleiner als 0.3 / 0.45 mm kostet teils Aufpreis) ---
+(rule "Via Bohrung"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.15mm)))
+
+(rule "Via Durchmesser"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.25mm)))
+
+(rule "Via Restring"
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.05mm)))
+
+# --- Bohrungen und Pads ---
+(rule "PTH Bohrung"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_size (min 0.15mm) (max 6.3mm)))
+
+(rule "PTH Restring (empfohlen 0.20 mm)"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.15mm)))
+
+(rule "NPTH Bohrung"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_size (min 0.5mm)))
+
+(rule "Langloch plattiert"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+  (constraint hole_size (min 0.35mm)))
+
+(rule "Langloch nicht plattiert"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X != A.Hole_Size_Y")
+  (constraint hole_size (min 1.0mm)))
+
+# --- Bohrung zu Bohrung ---
+(rule "Loch zu Loch (Vias)"
+  (constraint hole_to_hole (min 0.2mm)))
+
+(rule "Loch zu Loch (Pads)"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint hole_to_hole (min 0.45mm)))
+
+# --- Bohrung zu fremdem Kupfer ---
+(rule "Via Loch zu Leiterbahn"
+  (condition "A.Type == 'Via' && B.Type == 'Track'")
+  (constraint hole_clearance (min 0.2mm)))
+
+(rule "NPTH zu Leiterbahn"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical' && B.Type == 'Track'")
+  (constraint hole_clearance (min 0.2mm)))
+
+(rule "PTH Loch zu Leiterbahn (empfohlen 0.35 mm)"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
+  (constraint hole_clearance (min 0.28mm)))
+
+(rule "Innenlage Via Loch zu Kupfer"
+  (layer inner)
+  (condition "A.Type == 'Via'")
+  (constraint hole_clearance (min 0.2mm)))
+
+(rule "Innenlage PTH Loch zu Kupfer"
+  (layer inner)
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_clearance (min 0.3mm)))
+
+# --- Platinenkante (gefraest; bei V-Cut 0.4 mm verwenden) ---
+(rule "Kupfer zu Kante"
+  (constraint edge_clearance (min 0.2mm)))
+
+# --- Bestueckungsdruck ---
+(rule "Silk Texthoehe"
+  (condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'")
+  (constraint text_height (min 1.0mm)))
+
+(rule "Silk Strichstaerke"
+  (condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'")
+  (constraint text_thickness (min 0.15mm)))
+
+(rule "Silk zu Pad"
+  (condition "A.Type == 'Pad'")
+  (constraint silk_clearance (min 0.15mm)))

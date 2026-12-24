@@ -5,7 +5,7 @@
 	(uuid "e8004a96-275d-482c-90cf-cd7ad27705ae")
 	(paper "A5")
 	(lib_symbols
-		(symbol "Connectors_Generic:Conn_01x02"
+		(symbol "Connectors_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,10 +90,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x01_1_1"
 				(rectangle
 					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(end 1.27 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -113,17 +113,6 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
@@ -135,24 +124,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -138442,7 +138413,7 @@
 			(symbol "TLV9002DSG_1_3_2"
 				(rectangle
 					(start -2.54 3.81)
-					(end 2.286 -3.556)
+					(end 2.286 -3.81)
 					(stroke
 						(width 0)
 						(type solid)
@@ -138452,7 +138423,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 1.27 -6.096 90)
+					(at 1.27 -6.35 90)
 					(length 2.54)
 					(name "-"
 						(effects
@@ -138488,7 +138459,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -1.27 -6.096 90)
+					(at -1.27 -6.35 90)
 					(length 2.54)
 					(name "EP"
 						(effects
@@ -302870,7 +302841,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 46.99) (xy 115.57 46.99)
+			(xy 110.49 46.99) (xy 124.46 46.99)
 		)
 		(stroke
 			(width 0)
@@ -302910,6 +302881,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 52.07) (xy 121.92 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42a6b12c-5aec-4953-a670-ecbbeacc3764")
+	)
+	(wire
+		(pts
 			(xy 101.6 60.96) (xy 101.6 63.5)
 		)
 		(stroke
@@ -302937,6 +302918,16 @@
 			(type default)
 		)
 		(uuid "4df1ba3d-f0fa-442c-bf26-eb36dc426d44")
+	)
+	(wire
+		(pts
+			(xy 121.92 52.07) (xy 121.92 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e07fd19-97d4-4c9c-a777-18ffa0380d35")
 	)
 	(wire
 		(pts
@@ -303340,7 +303331,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 49.53) (xy 115.57 49.53)
+			(xy 110.49 49.53) (xy 121.92 49.53)
 		)
 		(stroke
 			(width 0)
@@ -303379,7 +303370,7 @@
 		)
 		(uuid "093a3cb5-3ee6-401d-9cd4-4d28367b6add")
 	)
-	(hierarchical_label "U_{Sense,Shunt}"
+	(hierarchical_label "U_{Sense,Vbus}"
 		(shape input)
 		(at 80.01 101.6 0)
 		(effects
@@ -303388,7 +303379,7 @@
 			)
 			(justify left)
 		)
-		(uuid "69e6e05d-9e5c-4408-8392-7f5e7640ac32")
+		(uuid "1617c3dd-68f3-4df9-a0a5-b7228a67cfc0")
 	)
 	(hierarchical_label "U_{Sense,Shunt}"
 		(shape input)
@@ -303411,6 +303402,85 @@
 			(justify right)
 		)
 		(uuid "a0de986c-32ad-4c01-ab51-69d8ef4df1cb")
+	)
+	(symbol
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 129.54 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00a80ada-d77c-43f0-878c-bcd0e9d25f22")
+		(property "Reference" "J7"
+			(at 132.08 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M+"
+			(at 132.08 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 129.54 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5deed5e-5189-439b-95eb-975df5d6b4ce")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/98a0efcd-595f-4981-966c-e5d38ecec77c"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Passives:R")
@@ -303602,88 +303672,6 @@
 				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/98a0efcd-595f-4981-966c-e5d38ecec77c"
 					(reference "U5")
 					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connectors_Generic:Conn_01x02")
-		(at 120.65 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "063e7357-0989-41ce-a0d8-685b8c44e454")
-		(property "Reference" "J2"
-			(at 123.19 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Motor"
-			(at 123.19 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
-			(at 120.65 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 120.65 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c641fc38-5ab7-4473-95cd-08c068e70b12")
-		)
-		(pin "1"
-			(uuid "493b4177-e6bf-4419-aa1a-7c1d587b3c91")
-		)
-		(instances
-			(project "hardware"
-				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/98a0efcd-595f-4981-966c-e5d38ecec77c"
-					(reference "J2")
-					(unit 1)
 				)
 			)
 		)
@@ -303918,6 +303906,85 @@
 			(project "hardware"
 				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/98a0efcd-595f-4981-966c-e5d38ecec77c"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors_Generic:Conn_01x01")
+		(at 129.54 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29f94f06-2363-4013-9e36-6a1940a6973a")
+		(property "Reference" "J6"
+			(at 132.08 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M-"
+			(at 132.08 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connectors:CONN-02x01_1.5mm_copy"
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a13995ff-544e-4f09-b465-baded2d5151e")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/98a0efcd-595f-4981-966c-e5d38ecec77c"
+					(reference "J6")
 					(unit 1)
 				)
 			)

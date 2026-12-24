@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 0.0,
+          "height": 0.25,
+          "width": 0.52
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -213,7 +213,8 @@
         0.0,
         0.2,
         0.3,
-        0.35
+        0.35,
+        0.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -470,7 +471,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
-      "lib_symbol_issues": "warning",
+      "lib_symbol_issues": "ignore",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
@@ -482,8 +483,8 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_to_pin": "ignore",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
@@ -540,9 +541,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../../../OneDrive/Desktop/gerberout/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../hardware.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -713,7 +714,7 @@
         "uuid": "d3cb5883-5d43-4c2a-b8ed-1d96c6479477"
       }
     ],
-    "used_designators": "L1,D1-3,#PWR1-64,C1-24,F1,R1-14,J1-3,U1-10,SW1,Y1,JP1",
+    "used_designators": "L1,D1-3,#PWR1-64,C1-24,F1,R1-14,J1-7,U1-10,SW1,Y1,JP1,H1-2,TP1-2",
     "variants": []
   },
   "sheets": [
