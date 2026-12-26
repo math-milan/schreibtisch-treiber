@@ -2005,7 +2005,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SPI_Flash:W25Q128JVS"
+		(symbol "Memory_Flash:W25Q16JVUXIQ"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2021,7 +2021,7 @@
 					)
 				)
 			)
-			(property "Value" "W25Q128JVS"
+			(property "Value" "W25Q16JVUXIQ"
 				(at 8.128 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2031,7 +2031,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(property "Footprint" "Package_DFN_QFN:USON-8_L3.0-W2.0-P0.50-BL-EP"
 				(at 0 -1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2074,7 +2074,7 @@
 					)
 				)
 			)
-			(symbol "W25Q128JVS_0_1"
+			(symbol "W25Q16JVUXIQ_0_1"
 				(rectangle
 					(start -11.43 10.16)
 					(end 11.43 -10.16)
@@ -2087,7 +2087,7 @@
 					)
 				)
 			)
-			(symbol "W25Q128JVS_1_1"
+			(symbol "W25Q16JVUXIQ_1_1"
 				(pin input line
 					(at -13.97 2.54 0)
 					(length 2.54)
@@ -2225,6 +2225,24 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -3.81 -12.7 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3008,10 +3026,6 @@
 		(uuid "0d261d05-f3dd-45b0-bc4b-a1a4076de5a1")
 	)
 	(no_connect
-		(at 129.54 123.19)
-		(uuid "0f40687f-160a-4b81-9f89-a2eb9289b6e3")
-	)
-	(no_connect
 		(at 129.54 97.79)
 		(uuid "13f3f91c-3d1e-438c-8acb-d6d3c9fddad8")
 	)
@@ -3026,10 +3040,6 @@
 	(no_connect
 		(at 129.54 163.83)
 		(uuid "4aabb48e-e929-4600-a0fa-b1c05499af31")
-	)
-	(no_connect
-		(at 129.54 128.27)
-		(uuid "5318b630-231c-4fbc-ae77-732861c6f3a2")
 	)
 	(no_connect
 		(at 129.54 80.01)
@@ -3064,20 +3074,12 @@
 		(uuid "c14e679e-0086-4bf5-927d-91272346a9a2")
 	)
 	(no_connect
-		(at 129.54 148.59)
-		(uuid "ca240d31-12dd-4f7c-9321-a8ca878613f2")
-	)
-	(no_connect
 		(at 85.09 173.99)
 		(uuid "cee105d7-65d8-4338-83f4-1b96dd42b196")
 	)
 	(no_connect
 		(at 110.49 72.39)
 		(uuid "e4971dcf-7feb-43ab-8ca3-e8529ac80977")
-	)
-	(no_connect
-		(at 129.54 120.65)
-		(uuid "ecfe79fe-39e3-4254-b3f6-f841f636a06d")
 	)
 	(no_connect
 		(at 129.54 92.71)
@@ -3322,6 +3324,16 @@
 			(type default)
 		)
 		(uuid "1e938607-f926-4b95-b855-c0d0f8bda114")
+	)
+	(wire
+		(pts
+			(xy 129.54 148.59) (xy 132.08 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d10e2c-aeb8-4050-9e5c-3d3dee8c5a01")
 	)
 	(wire
 		(pts
@@ -3615,6 +3627,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 69.85) (xy 237.49 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63ba3d48-a211-4e25-95d8-16b66e5f8a22")
+	)
+	(wire
+		(pts
 			(xy 68.58 49.53) (xy 68.58 48.26)
 		)
 		(stroke
@@ -3895,6 +3917,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 123.19) (xy 135.89 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "924b981e-42a9-47ff-9948-aa10bdba3c46")
+	)
+	(wire
+		(pts
 			(xy 114.3 41.91) (xy 106.68 41.91)
 		)
 		(stroke
@@ -3902,6 +3934,16 @@
 			(type default)
 		)
 		(uuid "966e3f50-e0a6-496c-a074-c7018271a634")
+	)
+	(wire
+		(pts
+			(xy 129.54 120.65) (xy 130.81 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f8df4fe-5957-42be-9158-37f09a6f88d9")
 	)
 	(wire
 		(pts
@@ -4085,7 +4127,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 151.13) (xy 132.08 151.13)
+			(xy 129.54 146.05) (xy 132.08 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4165,7 +4207,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 146.05) (xy 129.54 146.05)
+			(xy 132.08 151.13) (xy 129.54 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4538,6 +4580,17 @@
 		)
 		(uuid "49d7f91b-3afa-4e5f-bb82-c301522ca5cb")
 	)
+	(hierarchical_label "THEM_TX"
+		(shape input)
+		(at 132.08 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75fcf8d1-1e37-4da5-80c4-730b9aa6444b")
+	)
 	(hierarchical_label "RX"
 		(shape input)
 		(at 132.08 143.51 0)
@@ -4584,7 +4637,7 @@
 	)
 	(hierarchical_label "IN1"
 		(shape input)
-		(at 132.08 146.05 0)
+		(at 132.08 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4595,7 +4648,7 @@
 	)
 	(hierarchical_label "IN2"
 		(shape input)
-		(at 132.08 151.13 0)
+		(at 132.08 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4707,6 +4760,120 @@
 			(project "version_1"
 				(path "/df2e6b68-88d1-4cba-aea9-d70bb7614a8a/f720691c-679c-40ef-b8f0-816ab2c3772e"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Memory_Flash:W25Q16JVUXIQ")
+		(at 241.3 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05fcd14d-cb2c-4c39-ab01-44757ed3f86c")
+		(property "Reference" "U2"
+			(at 243.4433 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "W25Q16JVUXIQ"
+			(at 243.4433 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:USON-8_L3.0-W2.0-P0.50-BL-EP"
+			(at 241.3 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "16Mbit SPI Flasch"
+			(at 241.3 59.182 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C82317"
+			(at 243.4433 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "8"
+			(uuid "d437c7c5-df45-4059-ab51-dc1000cf3cfd")
+		)
+		(pin "6"
+			(uuid "510c0dbe-2e9e-4814-b2c4-37259eede612")
+		)
+		(pin "4"
+			(uuid "0b427bce-4972-4735-9455-b138f6103c7f")
+		)
+		(pin "7"
+			(uuid "2e2fef18-728d-48ce-b744-99527f170447")
+		)
+		(pin "1"
+			(uuid "d09cc918-ef5b-4f77-9e98-368321c6a032")
+		)
+		(pin "2"
+			(uuid "aeaedb4c-9496-4f38-b318-fcfcaffaafb8")
+		)
+		(pin "5"
+			(uuid "4eef5db8-4005-41b3-af8a-a55469c8c47d")
+		)
+		(pin "3"
+			(uuid "e43b6205-92ba-4973-a06b-a64bd9b80465")
+		)
+		(pin "9"
+			(uuid "854bfb74-15c5-4589-8157-cac1c9a190a2")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -5006,6 +5173,84 @@
 			(project ""
 				(path "/df2e6b68-88d1-4cba-aea9-d70bb7614a8a/f720691c-679c-40ef-b8f0-816ab2c3772e"
 					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 237.49 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24ef13d2-171c-4a4b-85cf-f1158a4a14af")
+		(property "Reference" "#PWR017"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 237.49 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbe797e1-63a9-4d85-aa15-a99463dfafd2")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -5501,135 +5746,6 @@
 			(project "version_1"
 				(path "/df2e6b68-88d1-4cba-aea9-d70bb7614a8a/f720691c-679c-40ef-b8f0-816ab2c3772e"
 					(reference "Y2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SPI_Flash:W25Q128JVS")
-		(at 241.3 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "49d4ec0c-31cd-4b64-8966-322de38e30f9")
-		(property "Reference" "U2"
-			(at 243.4433 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "W25Q128JVS"
-			(at 243.4433 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 241.3 58.166 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "16Mbit SPI Flasch"
-			(at 241.3 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C82317"
-			(at 243.4433 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "a2b0bdb1-7d68-41ee-9d54-308f4f069eed")
-		)
-		(pin "6"
-			(uuid "fb4cf3ee-dc75-4d44-8451-8ae103bf8603")
-		)
-		(pin "7"
-			(uuid "ebe9b1cc-4d78-4b29-b407-46ab5c34bdf9")
-		)
-		(pin "5"
-			(uuid "bdeb05d0-a7ee-4df5-b36e-9071c7da4884")
-		)
-		(pin "2"
-			(uuid "d333f0d5-fb0d-4e1c-a1f3-ee28818a231d")
-		)
-		(pin "8"
-			(uuid "58d47b37-f998-4349-9cdd-7be909c98b7f")
-		)
-		(pin "3"
-			(uuid "0d6d713a-b7ee-4f27-8970-fdd4cc939fdb")
-		)
-		(pin "4"
-			(uuid "2533d858-c784-4b0a-a697-769c87c29c91")
-		)
-		(instances
-			(project ""
-				(path "/5aaba75b-6eaa-4586-9a46-81f073abb6fc/9007a660-ad5d-4537-af96-903f3fa03bbc"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-			(project ""
-				(path "/9516276b-88b8-47b7-abba-5034726d4112/b31a6ee6-f49e-4c6f-bc99-8bf7b6923cdf"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-			(project "hardware"
-				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-			(project ""
-				(path "/df2e6b68-88d1-4cba-aea9-d70bb7614a8a/f720691c-679c-40ef-b8f0-816ab2c3772e"
-					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -6952,6 +7068,85 @@
 			(project "hardware"
 				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Test_Points:TestPoint")
+		(at 130.81 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8da69919-c6ff-4924-b5a6-6c27b1b32572")
+		(property "Reference" "TP4"
+			(at 135.89 119.3799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TX"
+			(at 135.89 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
+			(at 130.81 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51bdce6f-c97b-4c5e-b6c6-36ba992b7d26")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -8969,6 +9164,85 @@
 			(project "version_1"
 				(path "/df2e6b68-88d1-4cba-aea9-d70bb7614a8a/f720691c-679c-40ef-b8f0-816ab2c3772e"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Test_Points:TestPoint")
+		(at 135.89 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee9a0fb0-6488-4c71-a3c4-430174d985ab")
+		(property "Reference" "TP3"
+			(at 140.97 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX"
+			(at 140.97 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
+			(at 135.89 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 135.89 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bfc938f-368d-4189-af0e-2b7e93f4dc2a")
+		)
+		(instances
+			(project "hardware"
+				(path "/d3cb5883-5d43-4c2a-b8ed-1d96c6479477/16f5ed33-8021-497c-a4d0-03092f019b85"
+					(reference "TP3")
 					(unit 1)
 				)
 			)

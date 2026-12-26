@@ -22550,12 +22550,6 @@
 		(color 0 0 0 0)
 		(uuid "97393f26-d6e0-43ca-89a9-b57d010f32c6")
 	)
-	(junction
-		(at 130.81 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e91eb1ef-5d0e-407c-b3f9-45d8fe338d3b")
-	)
 	(no_connect
 		(at 127 55.88)
 		(uuid "4485157e-bf79-4867-9d1a-da4921a73cdb")
@@ -22567,16 +22561,6 @@
 	(no_connect
 		(at 127 72.39)
 		(uuid "bb97d088-8e7f-4b98-9f4d-1b8ac40dac85")
-	)
-	(wire
-		(pts
-			(xy 130.81 67.31) (xy 130.81 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05e52557-38b7-4627-9ad9-ca277f6d96d4")
 	)
 	(wire
 		(pts
@@ -22830,7 +22814,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 69.85) (xy 130.81 69.85)
+			(xy 133.35 67.31) (xy 130.81 67.31)
 		)
 		(stroke
 			(width 0)
@@ -22848,6 +22832,17 @@
 			(justify left)
 		)
 		(uuid "249cd72c-19b7-4111-9f6e-2e65f5cc8b5c")
+	)
+	(hierarchical_label "THEM_TX"
+		(shape input)
+		(at 130.81 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "376e9966-0904-4832-b05d-3721204eebe0")
 	)
 	(hierarchical_label "DATA_{Y}"
 		(shape input)
@@ -23370,7 +23365,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 133.35 69.85 270)
+		(at 133.35 67.31 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23380,7 +23375,7 @@
 		(dnp no)
 		(uuid "8da0e218-8696-49a8-8b85-4553b517d6bb")
 		(property "Reference" "#PWR058"
-			(at 129.54 69.85 0)
+			(at 129.54 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23391,7 +23386,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 139.192 69.85 90)
+			(at 139.192 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23401,7 +23396,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 69.85 0)
+			(at 133.35 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23412,7 +23407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 69.85 0)
+			(at 133.35 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23423,7 +23418,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 133.35 69.85 0)
+			(at 133.35 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
